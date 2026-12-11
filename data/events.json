@@ -1014,7 +1014,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "eth-alumni-eth-agri-food-alumni-mynetworking-2026-04-01",
@@ -1174,7 +1174,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "apv-apv-akademischer-pharmaziestudierenden-verein-der-eth-zrich-2026-04-05",
@@ -1605,7 +1605,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-amiv-vmp-poker-tournament-2026-04-29",
@@ -1631,7 +1631,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-womens-evening-with-belimo-2026-04-29",
@@ -1658,7 +1658,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "smw-beerpong-stamm-2026-04-29",
@@ -2186,7 +2186,7 @@
     },
     "easeOfEntry": 0.6000000000000001,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "swaz-wednesday-uncorked-terravigna-20052026-2026-05-20",
@@ -2402,7 +2402,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-drunk-haskell-2026-05-27",
@@ -2525,7 +2525,7 @@
     "date": "2026-06-13",
     "start_time": "10:00",
     "end_time": "14:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1205/",
     "food_type": "Food, Lunch, Beer, Beverages",
     "refreshments": "Food (food, lunch) · Drinks (beer, beverages)",
@@ -2548,67 +2548,7 @@
     },
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
-  },
-  {
-    "id": "vis-vis-x-geco-pokmon-tournament-2026-06-13",
-    "source": "vis",
-    "title": "VIS x GECo Pokémon Tournament",
-    "date": "2026-06-13",
-    "start_time": "00:00",
-    "end_time": "01:00",
-    "location": "CAB E31",
-    "url": "https://vis.ethz.ch/en/events/1208/",
-    "food_type": "Food, Beer",
-    "refreshments": "Food (food) · Drinks (beer)",
-    "refreshment_details": {
-      "categories": [
-        "food",
-        "drinks"
-      ],
-      "matches": {
-        "drinks": [
-          "beer"
-        ],
-        "food": [
-          "food"
-        ]
-      },
-      "summary": "Food (food) · Drinks (beer)"
-    },
-    "easeOfEntry": 0.44999999999999996,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
-  },
-  {
-    "id": "vis-vismas-sweater-sale-2026-06-13",
-    "source": "vis",
-    "title": "VISmas Sweater Sale",
-    "date": "2026-06-13",
-    "start_time": "00:00",
-    "end_time": "01:00",
-    "location": "CAB E31",
-    "url": "https://vis.ethz.ch/en/events/1170/",
-    "food_type": "Food, Beer",
-    "refreshments": "Food (food) · Drinks (beer)",
-    "refreshment_details": {
-      "categories": [
-        "food",
-        "drinks"
-      ],
-      "matches": {
-        "drinks": [
-          "beer"
-        ],
-        "food": [
-          "food"
-        ]
-      },
-      "summary": "Food (food) · Drinks (beer)"
-    },
-    "easeOfEntry": 0.44999999999999996,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-bjrnctf-2026-2026-06-13",
@@ -2958,6 +2898,36 @@
     "scraped_at": "2026-11-06T13:26:41Z"
   },
   {
+    "id": "vis-vis-x-geco-pokmon-tournament-2026-06-13",
+    "source": "vis",
+    "title": "VIS x GECo Pokémon Tournament",
+    "date": "2026-06-13",
+    "start_time": "00:00",
+    "end_time": "01:00",
+    "location": "CAB E31",
+    "url": "https://vis.ethz.ch/en/events/1208/",
+    "food_type": "Food, Beer",
+    "refreshments": "Food (food) · Drinks (beer)",
+    "refreshment_details": {
+      "categories": [
+        "food",
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "beer"
+        ],
+        "food": [
+          "food"
+        ]
+      },
+      "summary": "Food (food) · Drinks (beer)"
+    },
+    "easeOfEntry": 0.44999999999999996,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-10T21:37:18Z"
+  },
+  {
     "id": "vis-vis-x-jane-street-tech-talk-2026-06-13",
     "source": "vis",
     "title": "VIS x Jane Street: Tech Talk",
@@ -3049,6 +3019,36 @@
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
     "scraped_at": "2026-11-03T13:14:36Z"
+  },
+  {
+    "id": "vis-vismas-sweater-sale-2026-06-13",
+    "source": "vis",
+    "title": "VISmas Sweater Sale",
+    "date": "2026-06-13",
+    "start_time": "00:00",
+    "end_time": "01:00",
+    "location": "CAB E31",
+    "url": "https://vis.ethz.ch/en/events/1170/",
+    "food_type": "Food, Beer",
+    "refreshments": "Food (food) · Drinks (beer)",
+    "refreshment_details": {
+      "categories": [
+        "food",
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "beer"
+        ],
+        "food": [
+          "food"
+        ]
+      },
+      "summary": "Food (food) · Drinks (beer)"
+    },
+    "easeOfEntry": 0.44999999999999996,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-10T21:37:18Z"
   },
   {
     "id": "d-usys-connecting-the-dots-exploring-what-shapes-healthier-food-cho-2026-06-25",
@@ -3323,7 +3323,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vmp-ersti-lake-vmp-2026-09-17",
@@ -3492,34 +3492,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
-  },
-  {
-    "id": "vmp-how-to-hopo-vmp-2026-09-22",
-    "source": "vmp",
-    "title": "How To HoPo | VMP",
-    "date": "2026-09-22",
-    "start_time": "17:00",
-    "end_time": null,
-    "location": "VMP 1",
-    "url": "https://vmp.ethz.ch/en/events/how-to-hopo/",
-    "food_type": "Snacks",
-    "refreshments": "Snacks (snacks)",
-    "refreshment_details": {
-      "categories": [
-        "snacks"
-      ],
-      "matches": {
-        "snacks": [
-          "snacks"
-        ]
-      },
-      "summary": "Snacks (snacks)"
-    },
-    "easeOfEntry": 0.7,
-    "easeOfEntry_method": "gemini",
-    "scraped_at": "2026-09-21T11:25:21Z",
-    "easeOfEntry_reason": "Student association event with snacks."
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-amiv-general-assembly-2026-09-23",
@@ -3545,7 +3518,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-job-search-strategies-alumni-perspectives-2026-09-24",
@@ -3571,7 +3544,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-limes-ersti-apero-masters-edition-2026-09-24",
@@ -3601,7 +3574,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "esn-welcome-week-international-dinner-2026-09-24",
@@ -4153,7 +4126,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "apv-beerpong-turnier-mit-vcs-2026-10-15",
@@ -4238,7 +4211,7 @@
     },
     "easeOfEntry": 0.7500000000000001,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-web-teadegu-2026-10-20",
@@ -4416,7 +4389,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "amiv-web-beermile-2026-10-22",
@@ -4661,7 +4634,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-vis-x-dialectic-tech-talk-2026-10-27",
@@ -4774,7 +4747,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vcs-aktuelle-themen-der-hochschulpolitik-2026-11-03",
@@ -4905,7 +4878,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vseth-campus-live-pizza-plausch-2026-11-05",
@@ -5041,7 +5014,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-emacs-apro-2026-11-10",
@@ -5209,7 +5182,7 @@
     },
     "easeOfEntry": 0.2500000000000001,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "d-erdw-how-could-rna-kickstart-evolution-insights-from-a-small-self-2026-11-13",
@@ -5398,7 +5371,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "esn-monday-melt-baden-thermal-escape-esn-zrich-2026-11-20",
@@ -5862,6 +5835,32 @@
     "scraped_at": "2026-11-30T17:45:25Z"
   },
   {
+    "id": "amiv-web-events-amiv-an-der-eth-2026-12-01",
+    "source": "amiv-web",
+    "title": "Events | AMIV an der ETH",
+    "date": "2026-12-01",
+    "start_time": "10:00",
+    "end_time": "18:00",
+    "location": "Davos-Klosters, Graub",
+    "url": "https://amiv.ethz.ch/en/events",
+    "food_type": "Drink",
+    "refreshments": "Drinks (drink)",
+    "refreshment_details": {
+      "categories": [
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "drink"
+        ]
+      },
+      "summary": "Drinks (drink)"
+    },
+    "easeOfEntry": 1.0,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-11T22:39:38Z"
+  },
+  {
     "id": "d-usys-food-day-at-eth-zurich-2026-12-02",
     "source": "d-usys",
     "title": "Food Day at ETH Zurich",
@@ -6129,7 +6128,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vmp-vmp-fondue-vmp-2026-12-09",
@@ -6158,58 +6157,6 @@
     "scraped_at": "2026-12-09T19:40:13Z"
   },
   {
-    "id": "vis-untitled-event-2026-12-10",
-    "source": "vis",
-    "title": "Untitled Event",
-    "date": "2026-12-10",
-    "start_time": "18:00",
-    "end_time": "23:00",
-    "location": "CAB D 21",
-    "url": "https://vis.ethz.ch/en/events/rss.xml",
-    "food_type": "Food",
-    "refreshments": "Food (food)",
-    "refreshment_details": {
-      "categories": [
-        "food"
-      ],
-      "matches": {
-        "food": [
-          "food"
-        ]
-      },
-      "summary": "Food (food)"
-    },
-    "easeOfEntry": null,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
-  },
-  {
-    "id": "d-phys-upcoming-events-at-d-phys-2026-12-11",
-    "source": "d-phys",
-    "title": "Upcoming events at D-PHYS",
-    "date": "2026-12-11",
-    "start_time": "11:30",
-    "end_time": "14:45",
-    "location": "COPL 101",
-    "url": "https://events.phys.ethz.ch/",
-    "food_type": "Lunch",
-    "refreshments": "Food (lunch)",
-    "refreshment_details": {
-      "categories": [
-        "food"
-      ],
-      "matches": {
-        "food": [
-          "lunch"
-        ]
-      },
-      "summary": "Food (lunch)"
-    },
-    "easeOfEntry": 0.85,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
-  },
-  {
     "id": "esn-skisnowboard-day-trip-to-davos-and-aprs-ski-esn-zrich-2026-12-12",
     "source": "esn",
     "title": "Ski/Snowboard day trip to Davos and Après Ski | ESN Zürich",
@@ -6233,7 +6180,33 @@
     },
     "easeOfEntry": 0.3,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
+  },
+  {
+    "id": "vis-untitled-event-2026-12-12",
+    "source": "vis",
+    "title": "Untitled Event",
+    "date": "2026-12-12",
+    "start_time": "11:45",
+    "end_time": "15:00",
+    "location": "Uto Kulm",
+    "url": "https://vis.ethz.ch/en/events/rss.xml",
+    "food_type": "Food",
+    "refreshments": "Food (food)",
+    "refreshment_details": {
+      "categories": [
+        "food"
+      ],
+      "matches": {
+        "food": [
+          "food"
+        ]
+      },
+      "summary": "Food (food)"
+    },
+    "easeOfEntry": null,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-vis-goes-candle-making-uetliberg-edition-2026-12-12",
@@ -6242,7 +6215,7 @@
     "date": "2026-12-12",
     "start_time": "11:45",
     "end_time": "15:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1209/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6263,7 +6236,59 @@
     },
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
+  },
+  {
+    "id": "d-phys-upcoming-events-at-d-phys-2026-12-14",
+    "source": "d-phys",
+    "title": "Upcoming events at D-PHYS",
+    "date": "2026-12-14",
+    "start_time": "14:00",
+    "end_time": "16:15",
+    "location": "PHYS 1",
+    "url": "https://events.phys.ethz.ch/",
+    "food_type": "Lunch",
+    "refreshments": "Food (lunch)",
+    "refreshment_details": {
+      "categories": [
+        "food"
+      ],
+      "matches": {
+        "food": [
+          "lunch"
+        ]
+      },
+      "summary": "Food (lunch)"
+    },
+    "easeOfEntry": 0.85,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-11T22:39:38Z"
+  },
+  {
+    "id": "vmp-hopoko-vmp-2026-12-14",
+    "source": "vmp",
+    "title": "HoPoKo | VMP",
+    "date": "2026-12-14",
+    "start_time": "19:00",
+    "end_time": "21:00",
+    "location": "ML H43",
+    "url": "https://vmp.ethz.ch/en/events/hopoko-2026-12-14/",
+    "food_type": "Pizza",
+    "refreshments": "Food (pizza)",
+    "refreshment_details": {
+      "categories": [
+        "food"
+      ],
+      "matches": {
+        "food": [
+          "pizza"
+        ]
+      },
+      "summary": "Food (pizza)"
+    },
+    "easeOfEntry": null,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "smw-glhweinstamm-2026-12-16",
@@ -6299,7 +6324,7 @@
     "date": "2027-01-04",
     "start_time": "13:00",
     "end_time": "16:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1214/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6320,7 +6345,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-pvw-discrete-mathematics-week-1-afternoon-hs26-2027-01-04",
@@ -6329,7 +6354,7 @@
     "date": "2027-01-04",
     "start_time": "13:00",
     "end_time": "16:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1213/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6350,7 +6375,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-pvw-introduction-to-programming-week-1-morning-hs26-2027-01-04",
@@ -6359,7 +6384,7 @@
     "date": "2027-01-04",
     "start_time": "09:00",
     "end_time": "12:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1211/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6380,7 +6405,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-pvw-linear-algebra-week-1-morning-hs26-2027-01-04",
@@ -6389,7 +6414,7 @@
     "date": "2027-01-04",
     "start_time": "09:00",
     "end_time": "12:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1212/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6410,7 +6435,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-pvw-numcs-week-2-morning-hs26-2027-01-11",
@@ -6419,7 +6444,7 @@
     "date": "2027-01-11",
     "start_time": "09:00",
     "end_time": "12:00",
-    "location": "CAB E31",
+    "location": "CAB F21",
     "url": "https://vis.ethz.ch/en/events/1215/",
     "food_type": "Food, Beer",
     "refreshments": "Food (food) · Drinks (beer)",
@@ -6440,15 +6465,15 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-snowdayz-2027-2027-02-13",
     "source": "vis",
     "title": "Snowdayz 2027",
     "date": "2027-02-13",
-    "start_time": "00:00",
-    "end_time": "01:00",
+    "start_time": "01:00",
+    "end_time": "11:45",
     "location": "villages/morgins-26245/",
     "url": "https://vis.ethz.ch/en/events/1181/",
     "food_type": "Dinner, Food, Beer, Beverages",
@@ -6474,7 +6499,7 @@
     },
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "vis-intercollegiate-poker-team-qualifier-2027-02-20",
@@ -6533,7 +6558,7 @@
     },
     "easeOfEntry": 0.45000000000000007,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "aiv-vseth-verband-der-studierenden-an-der-eth-2027-04-20",
@@ -6566,7 +6591,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "aveth-postdoc-welcome-event-aveth-nodate",
@@ -6592,7 +6617,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "aveth-wine-cheese-networking-event-aveth-nodate",
@@ -6618,7 +6643,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "smw-esf-2026-organised-by-nodate",
@@ -6648,7 +6673,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "swaz-list-of-wines-swaz-student-wine-association-zurich-nodate",
@@ -6674,7 +6699,7 @@
     },
     "easeOfEntry": 0.2,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-10T21:37:18Z"
+    "scraped_at": "2026-12-11T22:39:38Z"
   },
   {
     "id": "aiv-beerpong-turnier-aiv-x-masterreise-nodate",
