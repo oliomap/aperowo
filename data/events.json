@@ -341,7 +341,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "aveth-semianr-series-aveth-2026-02-26",
@@ -2574,7 +2574,7 @@
     },
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-bjrnctf-2026-2026-06-13",
@@ -4237,7 +4237,7 @@
     },
     "easeOfEntry": 0.7500000000000001,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "amiv-web-teadegu-2026-10-20",
@@ -6292,36 +6292,6 @@
     "easeOfEntry_reason": "Student association social event."
   },
   {
-    "id": "d-phys-upcoming-events-at-d-phys-2026-12-17",
-    "source": "d-phys",
-    "title": "Upcoming events at D-PHYS",
-    "date": "2026-12-17",
-    "start_time": "11:00",
-    "end_time": "13:00",
-    "location": "PHYS 1",
-    "url": "https://events.phys.ethz.ch/",
-    "food_type": "Lunch, Apero",
-    "refreshments": "Food (lunch) · Drinks (apero)",
-    "refreshment_details": {
-      "categories": [
-        "food",
-        "drinks"
-      ],
-      "matches": {
-        "drinks": [
-          "apero"
-        ],
-        "food": [
-          "lunch"
-        ]
-      },
-      "summary": "Food (lunch) · Drinks (apero)"
-    },
-    "easeOfEntry": 0.85,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
-  },
-  {
     "id": "esn-bar-meetup-at-amboss-bar-esn-zrich-2026-12-17",
     "source": "esn",
     "title": "Bar MeetUp at Amboss-Bar | ESN Zürich",
@@ -6348,6 +6318,36 @@
     "scraped_at": "2026-12-16T16:29:15Z"
   },
   {
+    "id": "d-phys-upcoming-events-at-d-phys-2026-12-18",
+    "source": "d-phys",
+    "title": "Upcoming events at D-PHYS",
+    "date": "2026-12-18",
+    "start_time": "15:00",
+    "end_time": "16:30",
+    "location": "PHYS 1",
+    "url": "https://events.phys.ethz.ch/",
+    "food_type": "Lunch, Apero",
+    "refreshments": "Food (lunch) · Drinks (apero)",
+    "refreshment_details": {
+      "categories": [
+        "food",
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "apero"
+        ],
+        "food": [
+          "lunch"
+        ]
+      },
+      "summary": "Food (lunch) · Drinks (apero)"
+    },
+    "easeOfEntry": 0.85,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-18T11:46:29Z"
+  },
+  {
     "id": "vis-untitled-event-2026-12-18",
     "source": "vis",
     "title": "Untitled Event",
@@ -6371,7 +6371,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vmp-mic-goes-feasting-drinking-marveling-vmp-2026-12-19",
@@ -6427,7 +6427,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-pvw-discrete-mathematics-week-1-afternoon-hs26-2027-01-04",
@@ -6457,7 +6457,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-pvw-introduction-to-programming-week-1-morning-hs26-2027-01-04",
@@ -6487,7 +6487,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-pvw-linear-algebra-week-1-morning-hs26-2027-01-04",
@@ -6517,7 +6517,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-pvw-numcs-week-2-morning-hs26-2027-01-11",
@@ -6547,7 +6547,7 @@
     },
     "easeOfEntry": 1.0,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-snowdayz-2027-2027-02-13",
@@ -6581,7 +6581,7 @@
     },
     "easeOfEntry": 0.44999999999999996,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "vis-intercollegiate-poker-team-qualifier-2027-02-20",
@@ -6699,7 +6699,7 @@
     },
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "aveth-wine-cheese-networking-event-aveth-nodate",
@@ -6725,63 +6725,7 @@
     },
     "easeOfEntry": null,
     "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
-  },
-  {
-    "id": "smw-esf-2026-organised-by-nodate",
-    "source": "smw",
-    "title": "ESF 2026 – organised by",
-    "date": null,
-    "start_time": "20:00",
-    "end_time": "03:00",
-    "location": "LEGI 25",
-    "url": "https://esf.ethz.ch/",
-    "food_type": "Food, Drink",
-    "refreshments": "Food (food) · Drinks (drink)",
-    "refreshment_details": {
-      "categories": [
-        "food",
-        "drinks"
-      ],
-      "matches": {
-        "drinks": [
-          "drink"
-        ],
-        "food": [
-          "food"
-        ]
-      },
-      "summary": "Food (food) · Drinks (drink)"
-    },
-    "easeOfEntry": 1.0,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
-  },
-  {
-    "id": "swaz-list-of-wines-swaz-student-wine-association-zurich-nodate",
-    "source": "swaz",
-    "title": "List of Wines – SWAZ – Student Wine Association Zurich",
-    "date": null,
-    "start_time": "21:26",
-    "end_time": "02:00",
-    "location": "medoc/chateau-ramafort-edition-c.w.-kolbe-2016",
-    "url": "https://swaz.ethz.ch/list-of-wines/",
-    "food_type": "Wine",
-    "refreshments": "Drinks (wine)",
-    "refreshment_details": {
-      "categories": [
-        "drinks"
-      ],
-      "matches": {
-        "drinks": [
-          "wine"
-        ]
-      },
-      "summary": "Drinks (wine)"
-    },
-    "easeOfEntry": 0.2,
-    "easeOfEntry_method": "keyword",
-    "scraped_at": "2026-12-17T12:04:00Z"
+    "scraped_at": "2026-12-18T11:46:29Z"
   },
   {
     "id": "aiv-beerpong-turnier-aiv-x-masterreise-nodate",
@@ -6978,6 +6922,36 @@
     "easeOfEntry_reason": "Career talk on campus, easy to attend."
   },
   {
+    "id": "smw-esf-2026-organised-by-nodate",
+    "source": "smw",
+    "title": "ESF 2026 – organised by",
+    "date": null,
+    "start_time": "20:00",
+    "end_time": "03:00",
+    "location": "LEGI 25",
+    "url": "https://esf.ethz.ch/",
+    "food_type": "Food, Drink",
+    "refreshments": "Food (food) · Drinks (drink)",
+    "refreshment_details": {
+      "categories": [
+        "food",
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "drink"
+        ],
+        "food": [
+          "food"
+        ]
+      },
+      "summary": "Food (food) · Drinks (drink)"
+    },
+    "easeOfEntry": 1.0,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-17T12:04:00Z"
+  },
+  {
     "id": "smw-smw-smp-welcome-whitelist-nodate",
     "source": "smw",
     "title": "SMW-SMP · Welcome & whitelist",
@@ -7002,6 +6976,32 @@
     "easeOfEntry": 0.8,
     "easeOfEntry_method": "keyword",
     "scraped_at": "2026-11-27T15:49:26Z"
+  },
+  {
+    "id": "swaz-list-of-wines-swaz-student-wine-association-zurich-nodate",
+    "source": "swaz",
+    "title": "List of Wines – SWAZ – Student Wine Association Zurich",
+    "date": null,
+    "start_time": "21:26",
+    "end_time": "02:00",
+    "location": "medoc/chateau-ramafort-edition-c.w.-kolbe-2016",
+    "url": "https://swaz.ethz.ch/list-of-wines/",
+    "food_type": "Wine",
+    "refreshments": "Drinks (wine)",
+    "refreshment_details": {
+      "categories": [
+        "drinks"
+      ],
+      "matches": {
+        "drinks": [
+          "wine"
+        ]
+      },
+      "summary": "Drinks (wine)"
+    },
+    "easeOfEntry": 0.2,
+    "easeOfEntry_method": "keyword",
+    "scraped_at": "2026-12-17T12:04:00Z"
   },
   {
     "id": "vebis-semesterendapro-nodate",
